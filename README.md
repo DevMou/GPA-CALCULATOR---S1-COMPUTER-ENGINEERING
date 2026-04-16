@@ -9,7 +9,7 @@ A robust Command Line Interface tool built in C to calculate the first-semester 
 - **Professional Summary**: Generates a clean final report with mentions (Passable, Bien, etc.).
 
 ## 🚀 Getting Started
-1. Clone the repo: ``
+1. Clone the repo: `https://github.com/DevMou/GPA-CALCULATOR---S1-COMPUTER-ENGINEERING.git`
 2. Compile: `gcc main.c -o gpa_calc`
 3. Run: `./gpa_calc`
 
